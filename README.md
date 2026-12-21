@@ -1,4 +1,4 @@
-# Hi 👋, I'm Ridima Jain
+# Hi, I'm Ridima Jain
 
 <h3 align="center">AI/ML Enthusiast | Machine Learning Developer | Open Source Learner</h3>
 
