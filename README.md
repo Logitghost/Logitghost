@@ -1,39 +1,33 @@
-<div align="center">
+# Hi 👋, I'm Ridima Jain
 
-<img src="banner.svg" width="100%" alt="Ridima Jain, building ML from scratch" />
+<h3 align="center">AI/ML Enthusiast | Machine Learning Developer | Open Source Learner</h3>
 
-[![Portfolio](https://img.shields.io/badge/logitghost.github.io-visit-8A2BE2?style=for-the-badge)](https://logitghost.github.io)
+- Exploring **Machine Learning, Deep Learning, and AI**
+- Currently learning **PyTorch, NLP, and advanced ML concepts**
+- Working on **ML projects, Kaggle competitions, and real-world AI applications**
+- Interested in contributing to **Open Source, especially AI/ML projects**
+  
+### Connect with me:
 
-</div>
+<p align="left">
+<a href="https://github.com/RidimaJain018" target="_blank">
+<img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub"/>
+</a>
+</p>
 
-```python
-class Ridima(Student):
-    def forward(self, idea):
-        understanding = self.build_from_scratch(idea)
-        return self.ship(understanding)
-```
+### Languages and Tools:
 
-### 📉 training log
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,c,java,cpp" height="45" alt="Programming Languages"/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" height="45" alt="Machine Learning"/>
+<img src="https://skillicons.dev/icons?i=numpy,opencv" height="45" alt="Libraries"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter" height="45" alt="Developer Tools"/>
+</p>
 
-```text
-epoch 01  classical ML    regression, trees, SVMs, gradient descent by hand   ✔
-epoch 02  messy data      SMOTE, cluster-based imputation                     ✔
-epoch 03  neural nets     Bengio 2003 language model in PyTorch               ✔
-epoch 04  systems         RL environment, FastAPI, Docker, HF Spaces          ✔
-epoch 05  nanoGPT         next up                                             ▓▓░░░░
-```
+### Areas of Interest:
 
-### 🧰 pip freeze
-
-```text
-python  pytorch  scikit-learn  lightgbm  pandas  numpy
-langchain  chromadb  sentence-transformers  fastapi  docker  git
-```
-
----
-
-<div align="center">
-
-**Open to internships.** Pinned repos are just below 👇
-
-</div>
+- Machine Learning & Deep Learning
+- Natural Language Processing
+- Computer Vision
+- AI Research & Open Source Development
+- Data Science
